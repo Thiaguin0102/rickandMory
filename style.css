@@ -1,0 +1,36 @@
+body{
+    background-color: rgb(15, 80, 15);
+    padding: 30px;
+    color: aliceblue;
+}
+.lista_de_personagens{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+.card{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    border-radius: 10px;
+    padding: 5px;
+    img{
+        width: 200px;
+        height: 230px;
+        border-radius: 10px;
+    }
+    h2{
+        color: aqua;
+        span{
+            color: white;
+        }
+    }
+    p{
+        color: aqua;
+        span{
+            color: yellow;
+        }
+    }
+}
